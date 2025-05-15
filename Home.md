@@ -31,7 +31,6 @@ This repository implements the following commands:
 - [[sort]]
 - [[split]]
 - [[tail]]
-- [[tests]]
 - [[tr]]
 - [[ul]]
 - [[unexpand]]
