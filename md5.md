@@ -1,0 +1,1 @@
+The md5 command has not yet been converted to Swift.  It is not available in this repository.
